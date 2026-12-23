@@ -1,0 +1,588 @@
+{
+  "asset": {
+    "generator": "glTF-Transform v4.5.1",
+    "version": "2.0"
+  },
+  "accessors": [
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 3387,
+      "normalized": false,
+      "byteOffset": 0,
+      "bufferView": 0
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 748,
+      "normalized": false,
+      "byteOffset": 0,
+      "bufferView": 1
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5120,
+      "count": 748,
+      "normalized": true,
+      "byteOffset": 0,
+      "bufferView": 2
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5125,
+      "count": 574434,
+      "normalized": false,
+      "byteOffset": 0,
+      "bufferView": 3
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5120,
+      "count": 187598,
+      "normalized": true,
+      "byteOffset": 0,
+      "bufferView": 4
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 672,
+      "normalized": false,
+      "byteOffset": 6774,
+      "bufferView": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5120,
+      "count": 172,
+      "normalized": true,
+      "byteOffset": 0,
+      "bufferView": 5
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 748,
+      "max": [
+        8381,
+        23270,
+        8309
+      ],
+      "min": [
+        -10409,
+        -31711,
+        -8205
+      ],
+      "normalized": true,
+      "byteOffset": 0,
+      "bufferView": 6
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 187598,
+      "max": [
+        14909,
+        32767,
+        14149
+      ],
+      "min": [
+        -14909,
+        -25327,
+        -14149
+      ],
+      "normalized": true,
+      "byteOffset": 0,
+      "bufferView": 7
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5123,
+      "count": 187598,
+      "normalized": true,
+      "byteOffset": 0,
+      "bufferView": 8
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 172,
+      "max": [
+        3056,
+        -21110,
+        2740
+      ],
+      "min": [
+        -4184,
+        -32767,
+        -4820
+      ],
+      "normalized": true,
+      "byteOffset": 0,
+      "bufferView": 9
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5123,
+      "count": 172,
+      "normalized": true,
+      "byteOffset": 0,
+      "bufferView": 10
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 1,
+      "byteOffset": 0,
+      "byteLength": 8118,
+      "target": 34963,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "buffer": 0,
+          "byteOffset": 0,
+          "byteLength": 1431,
+          "mode": "TRIANGLES",
+          "byteStride": 2,
+          "count": 4059
+        }
+      }
+    },
+    {
+      "buffer": 1,
+      "byteOffset": 8120,
+      "byteLength": 5984,
+      "target": 34962,
+      "byteStride": 8,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "buffer": 0,
+          "byteOffset": 1432,
+          "byteLength": 4726,
+          "mode": "ATTRIBUTES",
+          "byteStride": 8,
+          "count": 748
+        }
+      }
+    },
+    {
+      "buffer": 1,
+      "byteOffset": 14104,
+      "byteLength": 2992,
+      "target": 34962,
+      "byteStride": 4,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "buffer": 0,
+          "byteOffset": 6160,
+          "byteLength": 1575,
+          "mode": "ATTRIBUTES",
+          "filter": "OCTAHEDRAL",
+          "byteStride": 4,
+          "count": 748
+        }
+      }
+    },
+    {
+      "buffer": 1,
+      "byteOffset": 17096,
+      "byteLength": 2297736,
+      "target": 34963,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "buffer": 0,
+          "byteOffset": 7736,
+          "byteLength": 196982,
+          "mode": "TRIANGLES",
+          "byteStride": 4,
+          "count": 574434
+        }
+      }
+    },
+    {
+      "buffer": 1,
+      "byteOffset": 2314832,
+      "byteLength": 750392,
+      "target": 34962,
+      "byteStride": 4,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "buffer": 0,
+          "byteOffset": 204720,
+          "byteLength": 306596,
+          "mode": "ATTRIBUTES",
+          "filter": "OCTAHEDRAL",
+          "byteStride": 4,
+          "count": 187598
+        }
+      }
+    },
+    {
+      "buffer": 1,
+      "byteOffset": 3065224,
+      "byteLength": 688,
+      "target": 34962,
+      "byteStride": 4,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "buffer": 0,
+          "byteOffset": 511316,
+          "byteLength": 397,
+          "mode": "ATTRIBUTES",
+          "filter": "OCTAHEDRAL",
+          "byteStride": 4,
+          "count": 172
+        }
+      }
+    },
+    {
+      "buffer": 1,
+      "byteOffset": 3065912,
+      "byteLength": 5984,
+      "target": 34962,
+      "byteStride": 8,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "buffer": 0,
+          "byteOffset": 511716,
+          "byteLength": 3624,
+          "mode": "ATTRIBUTES",
+          "byteStride": 8,
+          "count": 748
+        }
+      }
+    },
+    {
+      "buffer": 1,
+      "byteOffset": 3071896,
+      "byteLength": 1500784,
+      "target": 34962,
+      "byteStride": 8,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "buffer": 0,
+          "byteOffset": 515340,
+          "byteLength": 773429,
+          "mode": "ATTRIBUTES",
+          "byteStride": 8,
+          "count": 187598
+        }
+      }
+    },
+    {
+      "buffer": 1,
+      "byteOffset": 4572680,
+      "byteLength": 750392,
+      "target": 34962,
+      "byteStride": 4,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "buffer": 0,
+          "byteOffset": 1288772,
+          "byteLength": 635773,
+          "mode": "ATTRIBUTES",
+          "byteStride": 4,
+          "count": 187598
+        }
+      }
+    },
+    {
+      "buffer": 1,
+      "byteOffset": 5323072,
+      "byteLength": 1376,
+      "target": 34962,
+      "byteStride": 8,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "buffer": 0,
+          "byteOffset": 1924548,
+          "byteLength": 863,
+          "mode": "ATTRIBUTES",
+          "byteStride": 8,
+          "count": 172
+        }
+      }
+    },
+    {
+      "buffer": 1,
+      "byteOffset": 5324448,
+      "byteLength": 688,
+      "target": 34962,
+      "byteStride": 4,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "buffer": 0,
+          "byteOffset": 1925412,
+          "byteLength": 693,
+          "mode": "ATTRIBUTES",
+          "byteStride": 4,
+          "count": 172
+        }
+      }
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "textures": [
+    {
+      "source": 1,
+      "sampler": 0
+    },
+    {
+      "source": 0,
+      "sampler": 0
+    },
+    {
+      "source": 2,
+      "sampler": 0
+    },
+    {
+      "source": 4,
+      "sampler": 0
+    },
+    {
+      "source": 3,
+      "sampler": 0
+    },
+    {
+      "source": 5,
+      "sampler": 0
+    }
+  ],
+  "images": [
+    {
+      "name": "pine_sapling_medium_bark_nor_gl",
+      "mimeType": "image/jpeg",
+      "uri": "textures/pine_sapling_medium_bark_nor_gl_1k.jpg"
+    },
+    {
+      "name": "pine_sapling_medium_bark_diff",
+      "mimeType": "image/jpeg",
+      "uri": "textures/pine_sapling_medium_bark_diff_1k.jpg"
+    },
+    {
+      "name": "pine_sapling_medium_bark_rough",
+      "mimeType": "image/jpeg",
+      "uri": "textures/pine_sapling_medium_bark_arm_1k.jpg"
+    },
+    {
+      "name": "pine_sapling_medium_twig_nor_gl",
+      "mimeType": "image/jpeg",
+      "uri": "textures/pine_sapling_medium_twig_nor_gl_1k.jpg"
+    },
+    {
+      "name": "pine_sapling_medium_twig_diff",
+      "mimeType": "image/jpeg",
+      "uri": "textures/pine_sapling_medium_twig_diff_1k.jpg"
+    },
+    {
+      "name": "pine_sapling_medium_twig_rough",
+      "mimeType": "image/jpeg",
+      "uri": "textures/pine_sapling_medium_twig_arm_1k.jpg"
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "pine_sapling_medium.bin",
+      "byteLength": 1926108
+    },
+    {
+      "byteLength": 5325136,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "fallback": true
+        }
+      }
+    }
+  ],
+  "materials": [
+    {
+      "name": "pine_sapling_medium_bark",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "baseColorTexture": {
+          "index": 0,
+          "extensions": {
+            "KHR_texture_transform": {
+              "offset": [
+                0,
+                0.9000000655651093
+              ],
+              "scale": [
+                1.2000000476837158,
+                0.09999993443489075
+              ]
+            }
+          }
+        },
+        "metallicRoughnessTexture": {
+          "index": 2,
+          "extensions": {
+            "KHR_texture_transform": {
+              "offset": [
+                0,
+                0.9000000655651093
+              ],
+              "scale": [
+                1.2000000476837158,
+                0.09999993443489075
+              ]
+            }
+          }
+        }
+      },
+      "normalTexture": {
+        "index": 1,
+        "extensions": {
+          "KHR_texture_transform": {
+            "offset": [
+              0,
+              0.9000000655651093
+            ],
+            "scale": [
+              1.2000000476837158,
+              0.09999993443489075
+            ]
+          }
+        }
+      },
+      "extensions": {
+        "KHR_materials_ior": {
+          "ior": 1.4500000476837158
+        },
+        "KHR_materials_specular": {
+          "specularFactor": 0.03999999910593033
+        }
+      }
+    },
+    {
+      "name": "pine_sapling_medium_twig",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "baseColorTexture": {
+          "index": 3
+        },
+        "metallicRoughnessTexture": {
+          "index": 5
+        }
+      },
+      "normalTexture": {
+        "index": 4
+      },
+      "extensions": {
+        "KHR_materials_ior": {
+          "ior": 1.4500000476837158
+        },
+        "KHR_materials_specular": {
+          "specularFactor": 0.019999999552965164
+        }
+      }
+    },
+    {
+      "name": "pine_sapling_medium_dead_branches",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "metallicRoughnessTexture": {
+          "index": 2
+        }
+      },
+      "normalTexture": {
+        "index": 1
+      },
+      "extensions": {
+        "KHR_materials_ior": {
+          "ior": 1.4500000476837158
+        },
+        "KHR_materials_specular": {
+          "specularFactor": 0.03999999910593033
+        }
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "NurbsPath.006",
+      "primitives": [
+        {
+          "attributes": {
+            "TEXCOORD_0": 1,
+            "NORMAL": 2,
+            "POSITION": 7
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 0
+        },
+        {
+          "attributes": {
+            "NORMAL": 4,
+            "POSITION": 8,
+            "TEXCOORD_0": 9
+          },
+          "mode": 4,
+          "material": 1,
+          "indices": 3
+        },
+        {
+          "attributes": {
+            "NORMAL": 6,
+            "POSITION": 10,
+            "TEXCOORD_0": 11
+          },
+          "mode": 4,
+          "material": 2,
+          "indices": 5
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "pine_sapling_medium_a_LOD0",
+      "translation": [
+        -0.003769397735595703,
+        5.563072390854359,
+        0.10792338848114014
+      ],
+      "scale": [
+        5.749315075576305,
+        5.749315075576305,
+        5.749315075576305
+      ],
+      "mesh": 0
+    }
+  ],
+  "scenes": [
+    {
+      "name": "Scene",
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "scene": 0,
+  "extensionsUsed": [
+    "EXT_meshopt_compression",
+    "KHR_materials_ior",
+    "KHR_materials_specular",
+    "KHR_mesh_quantization",
+    "KHR_texture_transform"
+  ],
+  "extensionsRequired": [
+    "EXT_meshopt_compression",
+    "KHR_mesh_quantization",
+    "KHR_texture_transform"
+  ]
+}
