@@ -56,6 +56,8 @@ The public browser uses the height-field 2D implementation. The 3D clock was par
 
 ## 4. Rendering and performance
 
+![Historical environment concept and implementation stages](../media/evolution/environment-stages.jpg)
+
 ![Genuine matched scene comparisons](../media/evolution/scene-evolution.jpg)
 
 ### From early scene to physical-inspired shading
@@ -109,6 +111,8 @@ The team made repeatable screenshots across the four selected locations, three l
 Historical checks include 11 wind checks, 17 projected-location-label checks, 27 simulated-gaze logic checks, and 15 care-flow assertions recorded in the changelog/handoffs. Those development scripts were not all included in the scoped public source package. The release itself was built locally with `npm run build`; the initial browser smoke test mounted the canvas with no page error or failed asset response. This does not establish wearable, clinical or end-to-end sensor validation.
 
 ## 6. Film architecture
+
+![Browser runtime vs separate film architecture](../media/evolution/runtime-architecture.svg)
 
 The December presentation was developed as a **source-driven renderer**, not just an edited screen recording. It was a separate system in the course archive. This architecture is documented here for the design narrative; private camera plates, original film files and the film-production code are intentionally not included in the distributable browser prototype.
 

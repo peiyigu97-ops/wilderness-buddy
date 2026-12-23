@@ -80,6 +80,10 @@ These worlds are **stylized place-inspired environments**, not surveyed geograph
 
 ## 05 / Visual fidelity is an engineering problem
 
+![Actual environment evolution from geometric concept, asset proof of concept, lighting development and refined Ubud](media/evolution/environment-stages.jpg)
+
+*The original 6 Nov concept environment, real-asset proof of concept, early terrain/lighting development, and a later location-specific render are different historical stages. The matched-location evidence follows below.*
+
 ![Actual matched-view before-and-after captures: Ubud and Dolomites](media/evolution/scene-evolution.jpg)
 
 *Same location / view type, early and late development captures from the archived numbered iteration folders. Ubud iteration 01 → 29; Dolomites iteration 01 → 30. No image generation or retouching was used to manufacture the difference.*
@@ -107,6 +111,8 @@ These are **real-time visual approximations**, not full scientific simulations. 
 Numbers come from historical `CHANGELOG` / `HANDOFF` / QA reports, not a benchmark of the current GitHub build or a guarantee on other hardware. The team isolated GPU selection, shadow passes, draw calls, asset complexity and CPU rebuilds before choosing optimizations. See [development notes](docs/development-evolution.md#4-rendering-and-performance) for the experiments and rejected strategies.
 
 ## 06 / JavaScript architecture and deterministic interaction
+
+![Browser runtime and source-driven film architecture](media/evolution/runtime-architecture.svg)
 
 | Layer | Design and implementation |
 | --- | --- |
