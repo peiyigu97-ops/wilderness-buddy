@@ -4,9 +4,9 @@
 
 ![Wilderness Buddy island environment](media/hero-island.jpg)
 
-![Interaction design](https://img.shields.io/badge/Interaction%20Design-Research%20&%20Prototype-296b67) ![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-WebGL-1c2630?logo=three.js) ![Status](https://img.shields.io/badge/Status-Course%20Prototype-f2a5af)
+![Interaction design](https://img.shields.io/badge/Interaction%20Design-Research%20&%20Prototype-296b67) ![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-WebGL-1c2630?logo=three.js) ![Status](https://img.shields.io/badge/Status-Course%20Prototype-f2a5af) ![Code license](https://img.shields.io/badge/Code%20License-MIT-2ea44f)
 
-[中文项目介绍](#中文项目介绍) · [Try the prototype](#run-locally) · [Interaction architecture](#interaction-architecture) · [Asset credits](ASSETS.md)
+[中文项目介绍](#中文项目介绍) · [Try the prototype](#run-locally) · [Interaction architecture](#02--interaction-architecture) · [Asset credits](ASSETS.md)
 
 > Information Architecture Design course, Oct–Dec 2026. Portfolio case study and an interactive browser prototype by Peiyi Gu, built through an AI-assisted design and development workflow. Inspired by spatial computing; this is not a native visionOS application or a medical product.
 
@@ -101,4 +101,4 @@ npm run preview
 
 ## Credits & rights
 
-Course portfolio presentation: Peiyi Gu. AI-assisted prototyping; third-party assets remain under their respective terms. Environment assets: [Poly Haven](https://polyhaven.com/license), CC0. Earth imagery: NASA Earth Observatory, Blue Marble (R. Stöckli, R. Simmon), Black Marble (NASA Earth Observatory / NOAA NGDC), and three.js example maps. See [ASSETS.md](ASSETS.md) and [NASA media use guidelines](https://www.nasa.gov/nasa-brand-center/images-and-media/). No affiliation or endorsement is implied. External materials, personal desk recordings, raw research and unrelated course files are not included. No blanket reuse license is granted for original design and code; third-party licenses remain applicable.
+Course portfolio presentation: Peiyi Gu. AI-assisted prototyping; third-party assets remain under their respective terms. Environment assets: [Poly Haven](https://polyhaven.com/license), CC0. Earth imagery: NASA Earth Observatory, Blue Marble (R. Stöckli, R. Simmon), Black Marble (NASA Earth Observatory / NOAA NGDC), and three.js example maps. See [ASSETS.md](ASSETS.md) and [NASA media use guidelines](https://www.nasa.gov/nasa-brand-center/images-and-media/). No affiliation or endorsement is implied. External materials, personal desk recordings, raw research and unrelated course files are not included. **Original prototype code is released under the [MIT License](LICENSE).** This software license does not extend to the original design artwork, presentation images, screenshots, video/animation or other media in `media/`, which retain their respective rights. Third-party runtime assets remain subject to their own licenses and credits in [ASSETS.md](ASSETS.md); the [three.js MIT notice](licenses/third-party/three-js-MIT.txt) is reproduced separately.
