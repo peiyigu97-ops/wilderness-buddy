@@ -1,0 +1,273 @@
+{
+  "asset": {
+    "generator": "glTF-Transform v4.5.1",
+    "version": "2.0"
+  },
+  "accessors": [
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 16428,
+      "normalized": false,
+      "byteOffset": 0,
+      "bufferView": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5120,
+      "count": 7644,
+      "normalized": true,
+      "byteOffset": 0,
+      "bufferView": 1
+    },
+    {
+      "type": "VEC4",
+      "componentType": 5121,
+      "count": 7644,
+      "normalized": true,
+      "byteOffset": 0,
+      "bufferView": 2
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 7644,
+      "max": [
+        32767,
+        9005,
+        32659
+      ],
+      "min": [
+        -32767,
+        -9005,
+        -32659
+      ],
+      "normalized": true,
+      "byteOffset": 0,
+      "bufferView": 3
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5123,
+      "count": 7644,
+      "normalized": true,
+      "byteOffset": 0,
+      "bufferView": 4
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 1,
+      "byteOffset": 0,
+      "byteLength": 32856,
+      "target": 34963,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "buffer": 0,
+          "byteOffset": 0,
+          "byteLength": 6113,
+          "mode": "TRIANGLES",
+          "byteStride": 2,
+          "count": 16428
+        }
+      }
+    },
+    {
+      "buffer": 1,
+      "byteOffset": 32856,
+      "byteLength": 30576,
+      "target": 34962,
+      "byteStride": 4,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "buffer": 0,
+          "byteOffset": 6116,
+          "byteLength": 14714,
+          "mode": "ATTRIBUTES",
+          "filter": "OCTAHEDRAL",
+          "byteStride": 4,
+          "count": 7644
+        }
+      }
+    },
+    {
+      "buffer": 1,
+      "byteOffset": 63432,
+      "byteLength": 30576,
+      "target": 34962,
+      "byteStride": 4,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "buffer": 0,
+          "byteOffset": 20832,
+          "byteLength": 513,
+          "mode": "ATTRIBUTES",
+          "byteStride": 4,
+          "count": 7644
+        }
+      }
+    },
+    {
+      "buffer": 1,
+      "byteOffset": 94008,
+      "byteLength": 61152,
+      "target": 34962,
+      "byteStride": 8,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "buffer": 0,
+          "byteOffset": 21348,
+          "byteLength": 32302,
+          "mode": "ATTRIBUTES",
+          "byteStride": 8,
+          "count": 7644
+        }
+      }
+    },
+    {
+      "buffer": 1,
+      "byteOffset": 155160,
+      "byteLength": 30576,
+      "target": 34962,
+      "byteStride": 4,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "buffer": 0,
+          "byteOffset": 53652,
+          "byteLength": 26469,
+          "mode": "ATTRIBUTES",
+          "byteStride": 4,
+          "count": 7644
+        }
+      }
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "textures": [
+    {
+      "source": 1,
+      "sampler": 0
+    },
+    {
+      "source": 0,
+      "sampler": 0
+    },
+    {
+      "source": 2,
+      "sampler": 0
+    }
+  ],
+  "images": [
+    {
+      "name": "flower_gazania_nor_gl",
+      "mimeType": "image/jpeg",
+      "uri": "textures/flower_gazania_nor_gl_1k.jpg"
+    },
+    {
+      "name": "flower_gazania_diff",
+      "mimeType": "image/jpeg",
+      "uri": "textures/flower_gazania_diff_1k.jpg"
+    },
+    {
+      "name": "flower_gazania_rough",
+      "mimeType": "image/jpeg",
+      "uri": "textures/flower_gazania_arm_1k.jpg"
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "flower_gazania.bin",
+      "byteLength": 80124
+    },
+    {
+      "byteLength": 185736,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "fallback": true
+        }
+      }
+    }
+  ],
+  "materials": [
+    {
+      "name": "flower_gazania",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "metallicRoughnessTexture": {
+          "index": 2
+        }
+      },
+      "normalTexture": {
+        "index": 1
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Plane.097",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 1,
+            "COLOR_0": 2,
+            "POSITION": 3,
+            "TEXCOORD_0": 4
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 0
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "flower_gazania_a_LOD0",
+      "translation": [
+        0.027965162231880978,
+        0.05251475493988321,
+        -0.03193801691339282
+      ],
+      "rotation": [
+        -0.12347123124332424,
+        0.39284381499612153,
+        0.029324988273417858,
+        0.9108065860199508
+      ],
+      "scale": [
+        0.6708347871520854,
+        0.6708347840310422,
+        0.6708348548207607
+      ],
+      "mesh": 0
+    }
+  ],
+  "scenes": [
+    {
+      "name": "Scene",
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "scene": 0,
+  "extensionsUsed": [
+    "EXT_meshopt_compression",
+    "KHR_mesh_quantization"
+  ],
+  "extensionsRequired": [
+    "EXT_meshopt_compression",
+    "KHR_mesh_quantization"
+  ]
+}

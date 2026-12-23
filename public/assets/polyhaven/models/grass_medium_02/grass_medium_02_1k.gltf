@@ -1,0 +1,242 @@
+{
+  "asset": {
+    "generator": "glTF-Transform v4.5.1",
+    "version": "2.0"
+  },
+  "accessors": [
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 11757,
+      "normalized": false,
+      "byteOffset": 0,
+      "bufferView": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5120,
+      "count": 3560,
+      "normalized": true,
+      "byteOffset": 0,
+      "bufferView": 1
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 3560,
+      "max": [
+        32767,
+        11989,
+        11477
+      ],
+      "min": [
+        -32767,
+        -11989,
+        -11477
+      ],
+      "normalized": true,
+      "byteOffset": 0,
+      "bufferView": 2
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5123,
+      "count": 3560,
+      "normalized": true,
+      "byteOffset": 0,
+      "bufferView": 3
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 1,
+      "byteOffset": 0,
+      "byteLength": 23514,
+      "target": 34963,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "buffer": 0,
+          "byteOffset": 0,
+          "byteLength": 4095,
+          "mode": "TRIANGLES",
+          "byteStride": 2,
+          "count": 11757
+        }
+      }
+    },
+    {
+      "buffer": 1,
+      "byteOffset": 23516,
+      "byteLength": 14240,
+      "target": 34962,
+      "byteStride": 4,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "buffer": 0,
+          "byteOffset": 4096,
+          "byteLength": 6895,
+          "mode": "ATTRIBUTES",
+          "filter": "OCTAHEDRAL",
+          "byteStride": 4,
+          "count": 3560
+        }
+      }
+    },
+    {
+      "buffer": 1,
+      "byteOffset": 37756,
+      "byteLength": 28480,
+      "target": 34962,
+      "byteStride": 8,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "buffer": 0,
+          "byteOffset": 10992,
+          "byteLength": 15650,
+          "mode": "ATTRIBUTES",
+          "byteStride": 8,
+          "count": 3560
+        }
+      }
+    },
+    {
+      "buffer": 1,
+      "byteOffset": 66236,
+      "byteLength": 14240,
+      "target": 34962,
+      "byteStride": 4,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "buffer": 0,
+          "byteOffset": 26644,
+          "byteLength": 12292,
+          "mode": "ATTRIBUTES",
+          "byteStride": 4,
+          "count": 3560
+        }
+      }
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "textures": [
+    {
+      "source": 1,
+      "sampler": 0
+    },
+    {
+      "source": 0,
+      "sampler": 0
+    },
+    {
+      "source": 2,
+      "sampler": 0
+    }
+  ],
+  "images": [
+    {
+      "name": "grass_medium_02_nor_gl",
+      "mimeType": "image/jpeg",
+      "uri": "textures/grass_medium_02_nor_gl_1k.jpg"
+    },
+    {
+      "name": "grass_medium_02_diff-grass_medium_02_alpha",
+      "mimeType": "image/jpeg",
+      "uri": "textures/grass_medium_02_diff_1k.jpg"
+    },
+    {
+      "name": "grass_medium_02_rough",
+      "mimeType": "image/jpeg",
+      "uri": "textures/grass_medium_02_arm_1k.jpg"
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "grass_medium_02.bin",
+      "byteLength": 38936
+    },
+    {
+      "byteLength": 80476,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "fallback": true
+        }
+      }
+    }
+  ],
+  "materials": [
+    {
+      "name": "grass_medium_02",
+      "alphaMode": "BLEND",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "metallicRoughnessTexture": {
+          "index": 2
+        }
+      },
+      "normalTexture": {
+        "index": 1
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Plane.001",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 1,
+            "POSITION": 2,
+            "TEXCOORD_0": 3
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 0
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "grass_medium_02_a",
+      "translation": [
+        0.5881833350385648,
+        0.18995142455981673,
+        0.06746229190673755
+      ],
+      "scale": [
+        0.650396022387177,
+        0.650396022387177,
+        0.650396022387177
+      ],
+      "mesh": 0
+    }
+  ],
+  "scenes": [
+    {
+      "name": "Scene",
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "scene": 0,
+  "extensionsUsed": [
+    "EXT_meshopt_compression",
+    "KHR_mesh_quantization"
+  ],
+  "extensionsRequired": [
+    "EXT_meshopt_compression",
+    "KHR_mesh_quantization"
+  ]
+}
