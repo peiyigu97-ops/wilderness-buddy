@@ -1,0 +1,253 @@
+{
+  "asset": {
+    "generator": "glTF-Transform v4.5.1",
+    "version": "2.0"
+  },
+  "accessors": [
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 606,
+      "normalized": false,
+      "byteOffset": 0,
+      "bufferView": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5120,
+      "count": 203,
+      "normalized": true,
+      "byteOffset": 0,
+      "bufferView": 1
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 203,
+      "max": [
+        32767,
+        6144,
+        4480
+      ],
+      "min": [
+        -32767,
+        -6144,
+        -4480
+      ],
+      "normalized": true,
+      "byteOffset": 0,
+      "bufferView": 2
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5123,
+      "count": 203,
+      "normalized": true,
+      "byteOffset": 0,
+      "bufferView": 3
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 1,
+      "byteOffset": 0,
+      "byteLength": 1212,
+      "target": 34963,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "buffer": 0,
+          "byteOffset": 0,
+          "byteLength": 219,
+          "mode": "TRIANGLES",
+          "byteStride": 2,
+          "count": 606
+        }
+      }
+    },
+    {
+      "buffer": 1,
+      "byteOffset": 1212,
+      "byteLength": 812,
+      "target": 34962,
+      "byteStride": 4,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "buffer": 0,
+          "byteOffset": 220,
+          "byteLength": 460,
+          "mode": "ATTRIBUTES",
+          "filter": "OCTAHEDRAL",
+          "byteStride": 4,
+          "count": 203
+        }
+      }
+    },
+    {
+      "buffer": 1,
+      "byteOffset": 2024,
+      "byteLength": 1624,
+      "target": 34962,
+      "byteStride": 8,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "buffer": 0,
+          "byteOffset": 680,
+          "byteLength": 1154,
+          "mode": "ATTRIBUTES",
+          "byteStride": 8,
+          "count": 203
+        }
+      }
+    },
+    {
+      "buffer": 1,
+      "byteOffset": 3648,
+      "byteLength": 812,
+      "target": 34962,
+      "byteStride": 4,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "buffer": 0,
+          "byteOffset": 1836,
+          "byteLength": 873,
+          "mode": "ATTRIBUTES",
+          "byteStride": 4,
+          "count": 203
+        }
+      }
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "textures": [
+    {
+      "source": 1,
+      "sampler": 0
+    },
+    {
+      "source": 0,
+      "sampler": 0
+    },
+    {
+      "source": 2,
+      "sampler": 0
+    }
+  ],
+  "images": [
+    {
+      "name": "moss_01_nor_gl",
+      "mimeType": "image/jpeg",
+      "uri": "textures/moss_01_nor_gl_1k.jpg"
+    },
+    {
+      "name": "moss_01_diff-moss_01_alpha",
+      "mimeType": "image/jpeg",
+      "uri": "textures/moss_01_diff_1k.jpg"
+    },
+    {
+      "name": "moss_01_rough",
+      "mimeType": "image/jpeg",
+      "uri": "textures/moss_01_arm_1k.jpg"
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "moss_01.bin",
+      "byteLength": 2712
+    },
+    {
+      "byteLength": 4460,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "fallback": true
+        }
+      }
+    }
+  ],
+  "materials": [
+    {
+      "name": "moss_01",
+      "alphaMode": "BLEND",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "metallicRoughnessTexture": {
+          "index": 2
+        }
+      },
+      "normalTexture": {
+        "index": 1,
+        "scale": 2
+      },
+      "extensions": {
+        "KHR_materials_ior": {
+          "ior": 1.4500000476837158
+        },
+        "KHR_materials_specular": {
+          "specularFactor": 0
+        }
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Plane.003",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 1,
+            "POSITION": 2,
+            "TEXCOORD_0": 3
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 0
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "moss_01_c_LOD0",
+      "translation": [
+        0.09873089380562305,
+        0.016639985115034506,
+        0.0046189743297873065
+      ],
+      "scale": [
+        0.10763000138103962,
+        0.10763000138103962,
+        0.10763000138103962
+      ],
+      "mesh": 0
+    }
+  ],
+  "scenes": [
+    {
+      "name": "Scene",
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "scene": 0,
+  "extensionsUsed": [
+    "EXT_meshopt_compression",
+    "KHR_materials_ior",
+    "KHR_materials_specular",
+    "KHR_mesh_quantization"
+  ],
+  "extensionsRequired": [
+    "EXT_meshopt_compression",
+    "KHR_mesh_quantization"
+  ]
+}
