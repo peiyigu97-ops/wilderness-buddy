@@ -1,0 +1,241 @@
+{
+  "asset": {
+    "generator": "glTF-Transform v4.5.1",
+    "version": "2.0"
+  },
+  "accessors": [
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 47646,
+      "normalized": false,
+      "byteOffset": 0,
+      "bufferView": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5120,
+      "count": 11186,
+      "normalized": true,
+      "byteOffset": 0,
+      "bufferView": 1
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 11186,
+      "max": [
+        32767,
+        3752,
+        27519
+      ],
+      "min": [
+        -32767,
+        -3752,
+        -27519
+      ],
+      "normalized": true,
+      "byteOffset": 0,
+      "bufferView": 2
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5123,
+      "count": 11186,
+      "normalized": true,
+      "byteOffset": 0,
+      "bufferView": 3
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 1,
+      "byteOffset": 0,
+      "byteLength": 95292,
+      "target": 34963,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "buffer": 0,
+          "byteOffset": 0,
+          "byteLength": 17598,
+          "mode": "TRIANGLES",
+          "byteStride": 2,
+          "count": 47646
+        }
+      }
+    },
+    {
+      "buffer": 1,
+      "byteOffset": 95292,
+      "byteLength": 44744,
+      "target": 34962,
+      "byteStride": 4,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "buffer": 0,
+          "byteOffset": 17600,
+          "byteLength": 23106,
+          "mode": "ATTRIBUTES",
+          "filter": "OCTAHEDRAL",
+          "byteStride": 4,
+          "count": 11186
+        }
+      }
+    },
+    {
+      "buffer": 1,
+      "byteOffset": 140036,
+      "byteLength": 89488,
+      "target": 34962,
+      "byteStride": 8,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "buffer": 0,
+          "byteOffset": 40708,
+          "byteLength": 50682,
+          "mode": "ATTRIBUTES",
+          "byteStride": 8,
+          "count": 11186
+        }
+      }
+    },
+    {
+      "buffer": 1,
+      "byteOffset": 229524,
+      "byteLength": 44744,
+      "target": 34962,
+      "byteStride": 4,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "buffer": 0,
+          "byteOffset": 91392,
+          "byteLength": 34744,
+          "mode": "ATTRIBUTES",
+          "byteStride": 4,
+          "count": 11186
+        }
+      }
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "textures": [
+    {
+      "source": 1,
+      "sampler": 0
+    },
+    {
+      "source": 0,
+      "sampler": 0
+    },
+    {
+      "source": 2,
+      "sampler": 0
+    }
+  ],
+  "images": [
+    {
+      "name": "sand_rocks_small_01_nor_gl",
+      "mimeType": "image/jpeg",
+      "uri": "textures/sand_rocks_small_01_nor_gl_1k.jpg"
+    },
+    {
+      "name": "sand_rocks_small_01_diff",
+      "mimeType": "image/jpeg",
+      "uri": "textures/sand_rocks_small_01_diff_1k.jpg"
+    },
+    {
+      "name": "sand_rocks_small_01_rough",
+      "mimeType": "image/jpeg",
+      "uri": "textures/sand_rocks_small_01_arm_1k.jpg"
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "sand_rocks_small_01.bin",
+      "byteLength": 126136
+    },
+    {
+      "byteLength": 274268,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "fallback": true
+        }
+      }
+    }
+  ],
+  "materials": [
+    {
+      "name": "sand_rocks_small_01",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "metallicRoughnessTexture": {
+          "index": 2
+        }
+      },
+      "normalTexture": {
+        "index": 1
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "sand_rocks_small_type_01_remesh.001",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 1,
+            "POSITION": 2,
+            "TEXCOORD_0": 3
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 0
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "sand_rocks_small_01_LOD0",
+      "translation": [
+        -0.15991783230170498,
+        0.16404434909397558,
+        0.02439321069728706
+      ],
+      "scale": [
+        2.310959403032445,
+        2.310959403032445,
+        2.310959403032445
+      ],
+      "mesh": 0
+    }
+  ],
+  "scenes": [
+    {
+      "name": "Scene",
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "scene": 0,
+  "extensionsUsed": [
+    "EXT_meshopt_compression",
+    "KHR_mesh_quantization"
+  ],
+  "extensionsRequired": [
+    "EXT_meshopt_compression",
+    "KHR_mesh_quantization"
+  ]
+}

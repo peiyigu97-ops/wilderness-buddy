@@ -1,0 +1,241 @@
+{
+  "asset": {
+    "generator": "glTF-Transform v4.5.1",
+    "version": "2.0"
+  },
+  "accessors": [
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 11154,
+      "normalized": false,
+      "byteOffset": 0,
+      "bufferView": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5120,
+      "count": 2128,
+      "normalized": true,
+      "byteOffset": 0,
+      "bufferView": 1
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 2128,
+      "max": [
+        16770,
+        7428,
+        32767
+      ],
+      "min": [
+        -16770,
+        -7428,
+        -32767
+      ],
+      "normalized": true,
+      "byteOffset": 0,
+      "bufferView": 2
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5123,
+      "count": 2128,
+      "normalized": true,
+      "byteOffset": 0,
+      "bufferView": 3
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 1,
+      "byteOffset": 0,
+      "byteLength": 22308,
+      "target": 34963,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "buffer": 0,
+          "byteOffset": 0,
+          "byteLength": 4273,
+          "mode": "TRIANGLES",
+          "byteStride": 2,
+          "count": 11154
+        }
+      }
+    },
+    {
+      "buffer": 1,
+      "byteOffset": 22308,
+      "byteLength": 8512,
+      "target": 34962,
+      "byteStride": 4,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "buffer": 0,
+          "byteOffset": 4276,
+          "byteLength": 4415,
+          "mode": "ATTRIBUTES",
+          "filter": "OCTAHEDRAL",
+          "byteStride": 4,
+          "count": 2128
+        }
+      }
+    },
+    {
+      "buffer": 1,
+      "byteOffset": 30820,
+      "byteLength": 17024,
+      "target": 34962,
+      "byteStride": 8,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "buffer": 0,
+          "byteOffset": 8692,
+          "byteLength": 10565,
+          "mode": "ATTRIBUTES",
+          "byteStride": 8,
+          "count": 2128
+        }
+      }
+    },
+    {
+      "buffer": 1,
+      "byteOffset": 47844,
+      "byteLength": 8512,
+      "target": 34962,
+      "byteStride": 4,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "buffer": 0,
+          "byteOffset": 19260,
+          "byteLength": 6912,
+          "mode": "ATTRIBUTES",
+          "byteStride": 4,
+          "count": 2128
+        }
+      }
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "textures": [
+    {
+      "source": 1,
+      "sampler": 0
+    },
+    {
+      "source": 0,
+      "sampler": 0
+    },
+    {
+      "source": 2,
+      "sampler": 0
+    }
+  ],
+  "images": [
+    {
+      "name": "rock_09_nor_gl",
+      "mimeType": "image/jpeg",
+      "uri": "textures/rock_09_nor_gl_1k.jpg"
+    },
+    {
+      "name": "rock_09_diff",
+      "mimeType": "image/jpeg",
+      "uri": "textures/rock_09_diff_1k.jpg"
+    },
+    {
+      "name": "rock_09_rough",
+      "mimeType": "image/jpeg",
+      "uri": "textures/rock_09_arm_1k.jpg"
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "rock_09.bin",
+      "byteLength": 26172
+    },
+    {
+      "byteLength": 56356,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "fallback": true
+        }
+      }
+    }
+  ],
+  "materials": [
+    {
+      "name": "rock_09",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "metallicRoughnessTexture": {
+          "index": 2
+        }
+      },
+      "normalTexture": {
+        "index": 1
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "realCap_Model_1",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 1,
+            "POSITION": 2,
+            "TEXCOORD_0": 3
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 0
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "rock_09_LOD0",
+      "translation": [
+        0.000272141769528389,
+        0.01590033328604569,
+        0.011249536648392677
+      ],
+      "scale": [
+        0.072312256321311,
+        0.072312256321311,
+        0.072312256321311
+      ],
+      "mesh": 0
+    }
+  ],
+  "scenes": [
+    {
+      "name": "Scene",
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "scene": 0,
+  "extensionsUsed": [
+    "EXT_meshopt_compression",
+    "KHR_mesh_quantization"
+  ],
+  "extensionsRequired": [
+    "EXT_meshopt_compression",
+    "KHR_mesh_quantization"
+  ]
+}
