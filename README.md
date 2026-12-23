@@ -8,7 +8,7 @@
 
 [中文项目介绍](#中文项目介绍) · [Try the prototype](#run-locally) · [Interaction architecture](#02--interaction-architecture) · [Asset credits](ASSETS.md)
 
-> Information Architecture Design course, Oct–Dec 2026. Portfolio case study and an interactive browser prototype by Peiyi Gu, built through an AI-assisted design and development workflow. Inspired by spatial computing; this is not a native visionOS application or a medical product.
+> Information Architecture Design course, Oct–Dec 2026. Portfolio case study and interactive browser prototype co-created by [Peiyi Gu](https://github.com/peiyigu97-ops) and [sakura060228](https://github.com/sakura060228), with an AI-assisted design and development workflow. Inspired by spatial computing; this is not a native visionOS application or a medical product.
 
 ## 01 / The design question
 
@@ -57,7 +57,7 @@ These landscape images are design and rendering studies from the course's wider 
 | --- | --- |
 | ![Fur material iteration](media/fur-material-study.jpg) | ![Earth-to-island development contact sheet](media/descent-sequence.jpg) |
 
-I iterated from an information architecture and interaction storyboard to procedural materials, spatial scenes, a working state machine and reproducible screenshots. AI-assisted coding accelerated implementation, while visual checks, state transitions and explicit limitations remained part of the design review.
+We iterated from an information architecture and interaction storyboard to procedural materials, spatial scenes, a working state machine and reproducible screenshots. AI-assisted coding accelerated implementation, while visual checks, state transitions and explicit limitations remained part of the design review.
 
 The course presentation also explored a passthrough-style workspace and a session memory view; the curated example below is a **presentation concept frame**, not a claim that the browser prototype has a persistent journal or actual headset passthrough.
 
@@ -95,10 +95,10 @@ npm run preview
 
 ## 中文项目介绍
 
-旷野搭子是面向任务启动困难、时间感知困难和低压力陪伴需求的信息架构设计课程作品。核心是数字生命体「小栖」：以简短问答帮助开启任务，用时间地形显示时间流逝，并通过可拒绝的请求式互动邀请休息和身体照护。用户不会因为推迟、忽略或离开而被打分或惩罚。
+旷野搭子由 [古珮依](https://github.com/peiyigu97-ops) 与 [sakura060228](https://github.com/sakura060228) 共同创作，是面向任务启动困难、时间感知困难和低压力陪伴需求的信息架构设计课程作品。核心是数字生命体「小栖」：以简短问答帮助开启任务，用时间地形显示时间流逝，并通过可拒绝的请求式互动邀请休息和身体照护。用户不会因为推迟、忽略或离开而被打分或惩罚。
 
 项目从场景及交互研究、架构梳理、角色与空间视觉迭代，推进到 React / TypeScript / Three.js 可交互网页原型。仓库保留经过整理的设计案例、运行原型及其必要资源。语音、眼动和空间扫描均为模拟输入；不代表实际的 visionOS 应用或医疗干预产品。演示片中的场景展示与实时原型区分标注。
 
 ## Credits & rights
 
-Course portfolio presentation: Peiyi Gu. AI-assisted prototyping; third-party assets remain under their respective terms. Environment assets: [Poly Haven](https://polyhaven.com/license), CC0. Earth imagery: NASA Earth Observatory, Blue Marble (R. Stöckli, R. Simmon), Black Marble (NASA Earth Observatory / NOAA NGDC), and three.js example maps. See [ASSETS.md](ASSETS.md) and [NASA media use guidelines](https://www.nasa.gov/nasa-brand-center/images-and-media/). No affiliation or endorsement is implied. External materials, personal desk recordings, raw research and unrelated course files are not included. **Original prototype code is released under the [MIT License](LICENSE).** This software license does not extend to the original design artwork, presentation images, screenshots, video/animation or other media in `media/`, which retain their respective rights. Third-party runtime assets remain subject to their own licenses and credits in [ASSETS.md](ASSETS.md); the [three.js MIT notice](licenses/third-party/three-js-MIT.txt) is reproduced separately.
+Course project co-creators: [Peiyi Gu](https://github.com/peiyigu97-ops) and [sakura060228](https://github.com/sakura060228). AI-assisted prototyping; third-party assets remain under their respective terms. Environment assets: [Poly Haven](https://polyhaven.com/license), CC0. Earth imagery: NASA Earth Observatory, Blue Marble (R. Stöckli, R. Simmon), Black Marble (NASA Earth Observatory / NOAA NGDC), and three.js example maps. See [ASSETS.md](ASSETS.md) and [NASA media use guidelines](https://www.nasa.gov/nasa-brand-center/images-and-media/). No affiliation or endorsement is implied. External materials, personal desk recordings, raw research and unrelated course files are not included. **Original prototype code is released under the [MIT License](LICENSE).** This software license does not extend to the original design artwork, presentation images, screenshots, video/animation or other media in `media/`, which retain their respective rights. Third-party runtime assets remain subject to their own licenses and credits in [ASSETS.md](ASSETS.md); the [three.js MIT notice](licenses/third-party/three-js-MIT.txt) is reproduced separately.
