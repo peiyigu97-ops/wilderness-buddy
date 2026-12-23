@@ -1,0 +1,248 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap');
+
+:root {
+  --ultramarine: #1f2fa3;
+  --grass-dark: #1e7a3a;
+  --grass-mid: #3fa33a;
+  --grass-light: #b4d64a;
+  --cloud-pink: #f2a0b8;
+  --creature-pink: #f58cb0;
+  --warm-beige: #d8d5c6;
+  --deep-slate: #23262b;
+  --glow-yellow: #ffe070;
+  --glow-coral: #ff6b5e;
+  --glow-blue: #5bb8f0;
+  --glow-green: #5fd068;
+
+  /* ---- floating glass: one set of tokens for every panel in the experience -------------------
+     The reference the owner sent is a large, very soft, translucent surface: cool grey-black glass,
+     heavy blur, a hairline light border, a bright top edge, one deep soft shadow, and pastel light
+     bleeding through the lower bar. Every floating surface here is built from these five values so the
+     dialogue, the answer bar, the scan panel, the region card and the summary page read as one system. */
+  --wb-radius: 24px;
+  --wb-radius-lg: 30px;
+  --wb-glass: linear-gradient(180deg, rgba(44, 48, 62, 0.60) 0%, rgba(17, 19, 27, 0.58) 100%);
+  --wb-glass-soft: linear-gradient(180deg, rgba(44, 48, 62, 0.42) 0%, rgba(17, 19, 27, 0.38) 100%);
+  --wb-bar: rgba(12, 14, 20, 0.52);
+  --wb-border: rgba(255, 255, 255, 0.13);
+  --wb-border-soft: rgba(255, 255, 255, 0.07);
+  --wb-shadow: 0 28px 70px -28px rgba(0, 0, 0, 0.85), 0 10px 28px -14px rgba(0, 0, 0, 0.6);
+  --wb-inner: inset 0 1px 0 rgba(255, 255, 255, 0.16), inset 0 -1px 0 rgba(0, 0, 0, 0.28);
+  --wb-blur: blur(22px) saturate(150%);
+
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+html, body { background: #000; }
+
+#root { position: relative; width: 100vw; height: 100vh; }
+
+.ui-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 10;
+}
+
+.ui-layer button, .ui-layer .clickable { pointer-events: auto; }
+
+.fade-text {
+  color: rgba(255, 255, 255, 0.93);
+  font-weight: 400;
+  letter-spacing: 0.005em;
+  text-shadow: 0 1px 14px rgba(0, 0, 0, 0.5);
+}
+
+.skip-hint {
+  position: absolute;
+  bottom: 28px;
+  right: 32px;
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.42);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+/* ---- surfaces ------------------------------------------------------------------------------ */
+
+.panel-glass {
+  background: var(--wb-glass);
+  backdrop-filter: var(--wb-blur);
+  -webkit-backdrop-filter: var(--wb-blur);
+  border: 1px solid var(--wb-border);
+  border-radius: var(--wb-radius);
+  box-shadow: var(--wb-shadow), var(--wb-inner);
+}
+
+.panel-soft {
+  background: var(--wb-glass-soft);
+  backdrop-filter: var(--wb-blur);
+  -webkit-backdrop-filter: var(--wb-blur);
+  border: 1px solid var(--wb-border-soft);
+  border-radius: var(--wb-radius);
+  box-shadow: 0 16px 44px -22px rgba(0, 0, 0, 0.7), var(--wb-inner);
+}
+
+/* a floating group of controls — the toolbar in the reference: one dark pill holding several others */
+.pill-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px;
+  border-radius: 999px;
+  background: var(--wb-bar);
+  backdrop-filter: var(--wb-blur);
+  -webkit-backdrop-filter: var(--wb-blur);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 22px 54px -22px rgba(0, 0, 0, 0.85), var(--wb-inner);
+}
+
+.pill-group.is-column {
+  flex-direction: column;
+  align-items: stretch;
+  border-radius: 26px;
+}
+
+/* the button itself */
+.pill {
+  appearance: none;
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.10), rgba(255, 255, 255, 0.045));
+  color: rgba(255, 255, 255, 0.95);
+  border-radius: 999px;
+  padding: 9px 18px;
+  font-size: 13px;
+  font-family: inherit;
+  font-weight: 450;
+  letter-spacing: 0.005em;
+  cursor: pointer;
+  transition: background 180ms ease, transform 140ms cubic-bezier(.2,.7,.3,1), box-shadow 200ms ease;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.10);
+}
+
+.pill:hover {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.17), rgba(255, 255, 255, 0.08));
+  transform: translateY(-1px);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.16), 0 8px 20px -10px rgba(0, 0, 0, 0.7);
+}
+
+.pill:active { transform: scale(0.975); }
+
+/* the one action that continues: near-white, like the bright element in the reference */
+.pill.is-primary {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.94), rgba(226, 233, 244, 0.86));
+  color: #171a22;
+  border-color: rgba(255, 255, 255, 0.5);
+  font-weight: 500;
+  box-shadow: 0 10px 26px -12px rgba(210, 226, 255, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+.pill.is-primary:hover { background: linear-gradient(180deg, #ffffff, rgba(230, 236, 247, 0.92)); }
+
+.pill.is-quiet {
+  background: transparent;
+  border-color: transparent;
+  color: rgba(255, 255, 255, 0.62);
+  opacity: 1;
+}
+
+.pill.is-quiet:hover { background: rgba(255, 255, 255, 0.07); color: rgba(255, 255, 255, 0.85); }
+
+.pill:disabled { opacity: 0.4; cursor: default; transform: none; }
+
+.pill .k {
+  display: inline-block;
+  margin-left: 8px;
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  opacity: 0.45;
+}
+
+/* a round icon button, the size of the mute switch */
+.round-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  display: grid;
+  place-items: center;
+  background: var(--wb-glass-soft);
+  backdrop-filter: var(--wb-blur);
+  -webkit-backdrop-filter: var(--wb-blur);
+  border: 1px solid var(--wb-border);
+  box-shadow: 0 10px 26px -16px rgba(0, 0, 0, 0.8), var(--wb-inner);
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 13px;
+  cursor: pointer;
+  transition: background 180ms ease, transform 140ms ease;
+}
+
+.round-btn:hover { background: rgba(255, 255, 255, 0.14); transform: translateY(-1px); }
+
+/* pastel light bleeding through the lower bar, as in the reference. Purely decorative. */
+.dock-glow { position: relative; }
+.dock-glow > .glow {
+  position: absolute;
+  inset: -18px -14px -10px -14px;
+  pointer-events: none;
+  z-index: -1;
+  opacity: 0.55;
+  filter: blur(26px);
+  background:
+    radial-gradient(40% 70% at 12% 70%, rgba(255, 138, 120, 0.42), transparent 70%),
+    radial-gradient(45% 80% at 50% 80%, rgba(138, 190, 255, 0.36), transparent 72%),
+    radial-gradient(40% 70% at 88% 66%, rgba(126, 224, 168, 0.34), transparent 70%);
+}
+
+/* ---- small text helpers --------------------------------------------------------------------- */
+
+.caption {
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.tiny { font-size: 11.5px; color: rgba(255, 255, 255, 0.6); }
+
+.divider-v { width: 1px; height: 22px; background: rgba(255, 255, 255, 0.10); }
+
+/* ---- motion --------------------------------------------------------------------------------- */
+
+@keyframes wbFade { from { opacity: 0; } to { opacity: 1; } }
+
+@keyframes wbRise {
+  from { opacity: 0; transform: translateY(14px) scale(0.985); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes wbPulse {
+  0% { transform: translate(-50%, -50%) scale(0.7); opacity: 0.9; }
+  70% { transform: translate(-50%, -50%) scale(1.6); opacity: 0; }
+  100% { transform: translate(-50%, -50%) scale(1.6); opacity: 0; }
+}
+
+.rise-in { animation: wbRise 620ms cubic-bezier(.2,.7,.2,1) both; }
+
+/* ---- the end-of-session page: the game's own colours, not a grey card ---------------------------------------
+   It stands on the game's sky (SessionStage EndingSky), so its type has to hold up on a bright, saturated ground:
+   larger, whiter, with a soft ultramarine shadow, and the cards are ultramarine glass instead of grey-black. */
+.summary-page .caption {
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 12.5px;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-shadow: 0 0 3px rgba(12, 24, 110, 0.6), 0 1px 12px rgba(12, 24, 110, 0.65);
+}
+.summary-page .tiny {
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 13.5px;
+  text-shadow: 0 0 3px rgba(12, 24, 110, 0.6), 0 1px 10px rgba(12, 24, 110, 0.6);
+}
+.summary-page .fade-text { text-shadow: 0 0 3px rgba(12, 24, 110, 0.55), 0 1px 14px rgba(12, 24, 110, 0.6); }
+.summary-page .panel-soft,
+.summary-page .panel-glass {
+  background: linear-gradient(180deg, rgba(34, 52, 150, 0.62) 0%, rgba(16, 28, 100, 0.58) 100%);
+  border-color: rgba(255, 255, 255, 0.26);
+  box-shadow: 0 24px 60px -26px rgba(8, 16, 80, 0.75), var(--wb-inner);
+}
