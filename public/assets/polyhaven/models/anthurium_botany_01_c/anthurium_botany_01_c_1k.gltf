@@ -1,0 +1,253 @@
+{
+  "asset": {
+    "generator": "glTF-Transform v4.5.1",
+    "version": "2.0"
+  },
+  "accessors": [
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 12243,
+      "normalized": false,
+      "byteOffset": 0,
+      "bufferView": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5120,
+      "count": 2700,
+      "normalized": true,
+      "byteOffset": 0,
+      "bufferView": 1
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 2700,
+      "max": [
+        29943,
+        17878,
+        32767
+      ],
+      "min": [
+        -29943,
+        -17878,
+        -32767
+      ],
+      "normalized": true,
+      "byteOffset": 0,
+      "bufferView": 2
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5123,
+      "count": 2700,
+      "normalized": true,
+      "byteOffset": 0,
+      "bufferView": 3
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 1,
+      "byteOffset": 0,
+      "byteLength": 24486,
+      "target": 34963,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "buffer": 0,
+          "byteOffset": 0,
+          "byteLength": 4692,
+          "mode": "TRIANGLES",
+          "byteStride": 2,
+          "count": 12243
+        }
+      }
+    },
+    {
+      "buffer": 1,
+      "byteOffset": 24488,
+      "byteLength": 10800,
+      "target": 34962,
+      "byteStride": 4,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "buffer": 0,
+          "byteOffset": 4692,
+          "byteLength": 5018,
+          "mode": "ATTRIBUTES",
+          "filter": "OCTAHEDRAL",
+          "byteStride": 4,
+          "count": 2700
+        }
+      }
+    },
+    {
+      "buffer": 1,
+      "byteOffset": 35288,
+      "byteLength": 21600,
+      "target": 34962,
+      "byteStride": 8,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "buffer": 0,
+          "byteOffset": 9712,
+          "byteLength": 12911,
+          "mode": "ATTRIBUTES",
+          "byteStride": 8,
+          "count": 2700
+        }
+      }
+    },
+    {
+      "buffer": 1,
+      "byteOffset": 56888,
+      "byteLength": 10800,
+      "target": 34962,
+      "byteStride": 4,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "buffer": 0,
+          "byteOffset": 22624,
+          "byteLength": 8484,
+          "mode": "ATTRIBUTES",
+          "byteStride": 4,
+          "count": 2700
+        }
+      }
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "textures": [
+    {
+      "source": 1,
+      "sampler": 0
+    },
+    {
+      "source": 0,
+      "sampler": 0
+    },
+    {
+      "source": 2,
+      "sampler": 0
+    }
+  ],
+  "images": [
+    {
+      "name": "anthurium_botany_01_nor_gl",
+      "mimeType": "image/jpeg",
+      "uri": "textures/anthurium_botany_01_nor_gl_1k.jpg"
+    },
+    {
+      "name": "anthurium_botany_01_diff",
+      "mimeType": "image/jpeg",
+      "uri": "textures/anthurium_botany_01_diff_1k.jpg"
+    },
+    {
+      "name": "anthurium_botany_01_rough",
+      "mimeType": "image/jpeg",
+      "uri": "textures/anthurium_botany_01_arm_1k.jpg"
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "anthurium_botany_01.bin",
+      "byteLength": 31108
+    },
+    {
+      "byteLength": 67688,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "fallback": true
+        }
+      }
+    }
+  ],
+  "materials": [
+    {
+      "name": "anthurium_botany_01",
+      "alphaMode": "MASK",
+      "alphaCutoff": 0.5,
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "metallicRoughnessTexture": {
+          "index": 2
+        }
+      },
+      "normalTexture": {
+        "index": 1
+      },
+      "extensions": {
+        "KHR_materials_ior": {
+          "ior": 1.4500000476837158
+        },
+        "KHR_materials_specular": {
+          "specularFactor": 0.7100000381469727
+        }
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Plane.039",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 1,
+            "POSITION": 2,
+            "TEXCOORD_0": 3
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 0
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "anthurium_botany_01_c",
+      "translation": [
+        0.07572527974843979,
+        0.17243770021013916,
+        -0.01049765944480896
+      ],
+      "scale": [
+        0.3286937475204468,
+        0.3286937475204468,
+        0.3286937475204468
+      ],
+      "mesh": 0
+    }
+  ],
+  "scenes": [
+    {
+      "name": "Scene",
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "scene": 0,
+  "extensionsUsed": [
+    "EXT_meshopt_compression",
+    "KHR_materials_ior",
+    "KHR_materials_specular",
+    "KHR_mesh_quantization"
+  ],
+  "extensionsRequired": [
+    "EXT_meshopt_compression",
+    "KHR_mesh_quantization"
+  ]
+}

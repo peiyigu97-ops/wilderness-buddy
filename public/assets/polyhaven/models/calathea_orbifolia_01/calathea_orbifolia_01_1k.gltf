@@ -1,0 +1,257 @@
+{
+  "asset": {
+    "generator": "glTF-Transform v4.5.1",
+    "version": "2.0"
+  },
+  "accessors": [
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 10623,
+      "normalized": false,
+      "byteOffset": 0,
+      "bufferView": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5120,
+      "count": 2111,
+      "normalized": true,
+      "byteOffset": 0,
+      "bufferView": 1
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 2111,
+      "max": [
+        32767,
+        23150,
+        28679
+      ],
+      "min": [
+        -32767,
+        -23150,
+        -28679
+      ],
+      "normalized": true,
+      "byteOffset": 0,
+      "bufferView": 2
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5123,
+      "count": 2111,
+      "normalized": true,
+      "byteOffset": 0,
+      "bufferView": 3
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 1,
+      "byteOffset": 0,
+      "byteLength": 21246,
+      "target": 34963,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "buffer": 0,
+          "byteOffset": 0,
+          "byteLength": 3942,
+          "mode": "TRIANGLES",
+          "byteStride": 2,
+          "count": 10623
+        }
+      }
+    },
+    {
+      "buffer": 1,
+      "byteOffset": 21248,
+      "byteLength": 8444,
+      "target": 34962,
+      "byteStride": 4,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "buffer": 0,
+          "byteOffset": 3944,
+          "byteLength": 4037,
+          "mode": "ATTRIBUTES",
+          "filter": "OCTAHEDRAL",
+          "byteStride": 4,
+          "count": 2111
+        }
+      }
+    },
+    {
+      "buffer": 1,
+      "byteOffset": 29692,
+      "byteLength": 16888,
+      "target": 34962,
+      "byteStride": 8,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "buffer": 0,
+          "byteOffset": 7984,
+          "byteLength": 10476,
+          "mode": "ATTRIBUTES",
+          "byteStride": 8,
+          "count": 2111
+        }
+      }
+    },
+    {
+      "buffer": 1,
+      "byteOffset": 46580,
+      "byteLength": 8444,
+      "target": 34962,
+      "byteStride": 4,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "buffer": 0,
+          "byteOffset": 18460,
+          "byteLength": 7329,
+          "mode": "ATTRIBUTES",
+          "byteStride": 4,
+          "count": 2111
+        }
+      }
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "textures": [
+    {
+      "source": 1,
+      "sampler": 0
+    },
+    {
+      "source": 0,
+      "sampler": 0
+    },
+    {
+      "source": 2,
+      "sampler": 0
+    }
+  ],
+  "images": [
+    {
+      "name": "calathea_orbifolia_01_nor_gl",
+      "mimeType": "image/jpeg",
+      "uri": "textures/calathea_orbifolia_01_nor_gl_1k.jpg"
+    },
+    {
+      "name": "calathea_orbifolia_01_diff",
+      "mimeType": "image/jpeg",
+      "uri": "textures/calathea_orbifolia_01_diff_1k.jpg"
+    },
+    {
+      "name": "calathea_orbifolia_01_rough",
+      "mimeType": "image/jpeg",
+      "uri": "textures/calathea_orbifolia_01_arm_1k.jpg"
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "calathea_orbifolia_01.bin",
+      "byteLength": 25792
+    },
+    {
+      "byteLength": 55024,
+      "extensions": {
+        "EXT_meshopt_compression": {
+          "fallback": true
+        }
+      }
+    }
+  ],
+  "materials": [
+    {
+      "name": "calathea_orbifolia_01",
+      "alphaMode": "MASK",
+      "alphaCutoff": 0.5,
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "metallicRoughnessTexture": {
+          "index": 2
+        }
+      },
+      "normalTexture": {
+        "index": 1
+      },
+      "extensions": {
+        "KHR_materials_ior": {
+          "ior": 1.4500000476837158
+        },
+        "KHR_materials_specular": {
+          "specularColorFactor": [
+            1.1200000047683716,
+            1.1200000047683716,
+            1.1200000047683716
+          ]
+        }
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Plane.014",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 1,
+            "POSITION": 2,
+            "TEXCOORD_0": 3
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 0
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "calathea_orbifolia_01_a",
+      "translation": [
+        0.0065817683935165405,
+        0.2037210906855762,
+        -0.05268419533967972
+      ],
+      "scale": [
+        0.3002999573945999,
+        0.3002999573945999,
+        0.3002999573945999
+      ],
+      "mesh": 0
+    }
+  ],
+  "scenes": [
+    {
+      "name": "Scene",
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "scene": 0,
+  "extensionsUsed": [
+    "EXT_meshopt_compression",
+    "KHR_materials_ior",
+    "KHR_materials_specular",
+    "KHR_mesh_quantization"
+  ],
+  "extensionsRequired": [
+    "EXT_meshopt_compression",
+    "KHR_mesh_quantization"
+  ]
+}
